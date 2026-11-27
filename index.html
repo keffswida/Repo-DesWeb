@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buku Tamu - Kefi</title>
+
+  <!-- TailwindCSS v4 -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="px-6 py-8">
+    <div class="max-w-6xl mx-auto">
+      <h1 class="text-3xl font-bold tracking-tight">
+        Buku Tamu
+      </h1>
+      <p class="mt-2 text-sm text-gray-500">
+        Daftar pengunjung yang telah melakukan kunjungan.
+      </p>
+
+      <div class="mt-6 border-b border-orange-200"></div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-6 pb-10">
+
+    <!-- Summary -->
+    <section class="mb-8">
+      <div class="bg-white rounded-xl shadow-sm p-6 border-l-4 border-orange-500">
+        <p class="text-sm text-gray-500">
+          Total Pengunjung
+        </p>
+
+        <h2 class="text-3xl font-bold text-gray-800 mt-1">
+          10
+        </h2>
+
+        <p class="text-sm text-gray-400 mt-1">
+          Total data pengunjung terdaftar
+        </p>
+      </div>
+    </section>
+
+
+    <!-- Visitor Table -->
+    <section class="bg-white border border-gray-200 rounded-xl shadow-sm overflow-hidden">
+
+      <!-- Section Header -->
+      <div class="px-6 py-5 border-b border-gray-200">
+        <h2 class="text-lg font-semibold text-gray-900">
+          Daftar Pengunjung
+        </h2>
+
+        <p class="text-sm text-gray-500 mt-1">
+          Informasi data kunjungan tamu.
+        </p>
+      </div>
+
+      <!-- Table -->
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left">
+
+          <thead class="bg-gray-50 text-gray-500 text-xs uppercase tracking-wider">
+            <tr>
+              <th class="px-6 py-4 font-semibold">No.</th>
+              <th class="px-6 py-4 font-semibold">Nama Lengkap</th>
+              <th class="px-6 py-4 font-semibold">Instansi</th>
+              <th class="px-6 py-4 font-semibold">Tanggal</th>
+              <th class="px-6 py-4 font-semibold">Keperluan</th>
+              <th class="px-6 py-4 font-semibold">Keterangan</th>
+            </tr>
+          </thead>
+
+          <tbody class="divide-y divide-gray-100 cursor-pointer">
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">01</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Andi Pratama</td>
+              <td class="px-6 py-4">Universitas Dinamika</td>
+              <td class="px-6 py-4 whitespace-nowrap">27-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-orange-50 text-orange-700 px-3 py-1 rounded-full text-xs font-medium">Penelitian</span>
+              </td>
+              <td class="px-6 py-4">Pengumpulan data</td>
+            </tr>
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">02</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Budi Santoso</td>
+              <td class="px-6 py-4">PT Maju Jaya</td>
+              <td class="px-6 py-4 whitespace-nowrap">27-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-xs font-medium">Pertemuan</span>
+              </td>
+              <td class="px-6 py-4">Meeting kerja sama</td>
+            </tr>
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">03</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Siti Rahmawati</td>
+              <td class="px-6 py-4">SMK Negeri 1 Surabaya</td>
+              <td class="px-6 py-4 whitespace-nowrap">26-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-medium">Kunjungan</span>
+              </td>
+              <td class="px-6 py-4">Studi lapangan</td>
+            </tr>
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">04</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Dimas Saputra</td>
+              <td class="px-6 py-4">Universitas Airlangga</td>
+              <td class="px-6 py-4 whitespace-nowrap">26-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-orange-50 text-orange-700 px-3 py-1 rounded-full text-xs font-medium">Penelitian</span>
+              </td>
+              <td class="px-6 py-4">Wawancara narasumber</td>
+            </tr>
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">05</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Rina Amelia</td>
+              <td class="px-6 py-4">CV Sejahtera</td>
+              <td class="px-6 py-4 whitespace-nowrap">25-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-purple-50 text-purple-700 px-3 py-1 rounded-full text-xs font-medium">Bisnis</span>
+              </td>
+              <td class="px-6 py-4">Penawaran kerja sama</td>
+            </tr>
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">06</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Fajar Nugraha</td>
+              <td class="px-6 py-4">PT Teknologi Indonesia</td>
+              <td class="px-6 py-4 whitespace-nowrap">25-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-xs font-medium">Pertemuan</span>
+              </td>
+              <td class="px-6 py-4">Diskusi proyek</td>
+            </tr>
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">07</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Dewi Lestari</td>
+              <td class="px-6 py-4">Universitas Negeri Surabaya</td>
+              <td class="px-6 py-4 whitespace-nowrap">24-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-medium">Kunjungan</span>
+              </td>
+              <td class="px-6 py-4">Kunjungan akademik</td>
+            </tr>
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">08</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Rizky Firmansyah</td>
+              <td class="px-6 py-4">PT Digital Kreatif</td>
+              <td class="px-6 py-4 whitespace-nowrap">24-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-purple-50 text-purple-700 px-3 py-1 rounded-full text-xs font-medium">Bisnis</span>
+              </td>
+              <td class="px-6 py-4">Konsultasi bisnis</td>
+            </tr>
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">09</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Nadia Putri</td>
+              <td class="px-6 py-4">SMA Negeri 5 Surabaya</td>
+              <td class="px-6 py-4 whitespace-nowrap">23-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-orange-50 text-orange-700 px-3 py-1 rounded-full text-xs font-medium">Penelitian</span>
+              </td>
+              <td class="px-6 py-4">Observasi sekolah</td>
+            </tr>
+
+            <tr class="hover:bg-orange-50/50 transition-colors">
+              <td class="px-6 py-4 text-gray-400">10</td>
+              <td class="px-6 py-4 font-medium text-gray-900">Agus Setiawan</td>
+              <td class="px-6 py-4">PT Sumber Makmur</td>
+              <td class="px-6 py-4 whitespace-nowrap">22-11-2026</td>
+              <td class="px-6 py-4">
+                <span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-xs font-medium">Pertemuan</span>
+              </td>
+              <td class="px-6 py-4">Konsultasi perusahaan</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Table Footer -->
+      <div class="px-6 py-4 bg-gray-50 border-t border-gray-200">
+        <p class="text-xs text-gray-500">
+          Menampilkan 10 data pengunjung.
+        </p>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-200 py-6">
+    <p class="text-center text-xs text-gray-400">
+      &copy; 2026 Buku Tamu @keffswida. All Rights Reserved.
+    </p>
+  </footer>
+
+</body>
+
+</html>
